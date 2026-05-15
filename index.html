@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fish Flex MU | Premium Mauritian Angling</title>
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .initial-hide {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+        }
+        .reveal { opacity: 1; transform: translateY(0); }
+        
+        .pricing-card {
+            transition: transform 0.1s ease-out, box-shadow 0.3s ease;
+            transform-style: preserve-3d;
+        }
+        
+        #mouse-gradient {
+            background: radial-gradient(circle at center, rgba(37,99,235,0.15) 0%, transparent 70%);
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+        }
+        .animate-float { animation: float 4s ease-in-out infinite; }
+    </style>
+</head>
+<body class="bg-slate-950 text-white selection:bg-blue-500/30">
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#home" class="flex items-center gap-2 group cursor-pointer">
+                <div class="w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center group-hover:rotate-12 transition-transform">
+                    <i data-lucide="fish" class="text-white w-6 h-6"></i>
+                </div>
+                <span class="font-black text-2xl tracking-tighter">FISH<span class="text-blue-500">FLEX</span></span>
+            </a>
+            <div class="hidden md:flex gap-10 text-sm font-bold uppercase tracking-widest text-slate-400">
+                <a href="#home" class="hover:text-blue-400 transition-colors">Home</a>
+                <a href="#about" class="hover:text-blue-400 transition-colors">About</a>
+                <a href="#pricing" class="hover:text-blue-400 transition-colors">Kits</a>
+                <a href="#contact" class="hover:text-blue-400 transition-colors">Contact</a>
+            </div>
+            <a href="#pricing" class="bg-blue-600 hover:bg-blue-500 px-6 py-2.5 rounded-full font-bold transition-all shadow-lg shadow-blue-600/20 text-white inline-block">Shop Now</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_var(--tw-gradient-stops))] from-blue-900/20 via-slate-950 to-slate-950"></div>
+        <div id="mouse-gradient" class="absolute inset-0 opacity-40 pointer-events-none"></div>
+        
+        <div class="relative z-10 text-center px-6 max-w-5xl">
+            <div class="mb-8 flex justify-center initial-hide">
+                <div class="relative p-1 rounded-full bg-blue-500/20 border border-blue-500/30 animate-float">
+                    <img src="./asset/WhatsApp Image 2026-04-07 at 18.09.47(1).jpeg" alt="Logo" class="h-32 w-32 md:h-40 md:w-40 rounded-full object-cover grayscale hover:grayscale-0 transition-all duration-500">
+                </div>
+            </div>
+            <h1 class="text-7xl md:text-9xl font-black mb-6 tracking-tighter initial-hide" style="transition-delay: 0.1s">
+                CAST <span class="text-blue-500">BIG.</span>
+            </h1>
+            <p class="text-slate-400 text-xl md:text-2xl mb-12 max-w-2xl mx-auto font-light initial-hide" style="transition-delay: 0.2s">
+                Mauritius' premier destination for elite fishing gear. Engineered for the Indian Ocean.
+            </p>
+            <div class="flex flex-wrap gap-4 justify-center initial-hide" style="transition-delay: 0.3s">
+                <a href="#pricing" class="px-10 py-5 bg-blue-600 hover:bg-blue-500 rounded-full font-black text-lg transition-all hover:-translate-y-1">
+                    Explore Bundles
+                </a>
+                <a href="#about" class="px-10 py-5 border border-slate-700 hover:bg-slate-900 rounded-full font-black text-lg transition-all">
+                    Our Story
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-32 bg-slate-950 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+            <div class="initial-hide">
+                <h2 class="text-4xl md:text-5xl font-black mb-8 italic">THE <span class="text-blue-500 underline">FLEX</span> PHILOSOPHY</h2>
+                <p class="text-slate-400 text-lg leading-relaxed mb-6">
+                    Founded in the heart of Mahebourg, Fish Flex MU was born from a simple realization: Mauritian anglers deserve equipment that matches the intensity of our waters.
+                </p>
+                <div class="grid grid-cols-2 gap-6 mt-10">
+                    <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800">
+                        <i data-lucide="shield-check" class="text-blue-500 mb-4"></i>
+                        <h4 class="font-bold mb-2">Saltwater Tested</h4>
+                        <p class="text-slate-500 text-sm">Corrosion-resistant materials built for the coast.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800">
+                        <i data-lucide="zap" class="text-blue-500 mb-4"></i>
+                        <h4 class="font-bold mb-2">Local Support</h4>
+                        <p class="text-slate-500 text-sm">Expert advice from anglers who know the lagoons.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative initial-hide" style="transition-delay: 0.2s">
+                <img src="asset/mauritius-fishing 1.jpg" class="rounded-3xl shadow-2xl grayscale hover:grayscale-0 transition-all duration-700" alt="Fishing in Mauritius">
+                <div class="absolute -bottom-6 -left-6 bg-blue-600 p-8 rounded-2xl hidden lg:block">
+                    <span class="text-5xl font-black block">15+</span>
+                    <span class="text-sm font-bold uppercase tracking-widest">Years Experience</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section id="pricing" class="py-32 bg-slate-900/30 px-6 border-y border-slate-900">
+        <div class="max-w-7xl mx-auto text-center mb-20">
+            <h2 class="text-5xl md:text-6xl font-black mb-6 initial-hide">CHOOSE YOUR <span class="text-blue-500">KIT</span></h2>
+            <p class="text-slate-400 text-lg initial-hide">All-in-one bundles to get you on the water faster.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            <!-- Card 1 -->
+            <div class="pricing-card initial-hide p-8 rounded-3xl bg-slate-950 border border-slate-800 flex flex-col" style="transition-delay: 0.1s">
+                <h3 class="text-2xl font-bold mb-2">Starter Kit</h3>
+                <div class="text-4xl font-black mb-8 text-blue-400">MUR 1,500</div>
+                <ul class="space-y-4 mb-10 flex-1 text-slate-400">
+                    <li class="flex gap-3"><i data-lucide="check" class="text-blue-500 w-5 h-5"></i> 7ft Fiberglass Rod</li>
+                    <li class="flex gap-3"><i data-lucide="check" class="text-blue-500 w-5 h-5"></i> Basic Spinning Reel</li>
+                    <li class="flex gap-3"><i data-lucide="check" class="text-blue-500 w-5 h-5"></i> Tackle Box</li>
+                </ul>
+                <button class="w-full py-4 rounded-xl border border-blue-500/30 text-blue-400 font-bold hover:bg-blue-500/10 transition-all">Order Now</button>
+            </div>
+            <!-- Card 2 (Pro) -->
+            <div class="pricing-card initial-hide p-8 rounded-3xl bg-blue-600 shadow-2xl shadow-blue-600/20 flex flex-col scale-105" style="transition-delay: 0.2s">
+                <h3 class="text-2xl font-bold mb-2">Pro Angler</h3>
+                <div class="text-4xl font-black mb-8 text-slate-950">MUR 4,200</div>
+                <ul class="space-y-4 mb-10 flex-1 text-blue-100">
+                    <li class="flex gap-3"><i data-lucide="check" class="text-slate-900 w-5 h-5"></i> Carbon Fiber (9ft)</li>
+                    <li class="flex gap-3"><i data-lucide="check" class="text-slate-900 w-5 h-5"></i> High-Speed Reel</li>
+                    <li class="flex gap-3"><i data-lucide="check" class="text-slate-900 w-5 h-5"></i> Lure Master Pack</li>
+                </ul>
+                <button class="w-full py-4 rounded-xl bg-slate-950 text-white font-bold hover:bg-slate-900 transition-all shadow-lg">Select Bundle</button>
+            </div>
+            <!-- Card 3 -->
+            <div class="pricing-card initial-hide p-8 rounded-3xl bg-slate-950 border border-slate-800 flex flex-col" style="transition-delay: 0.3s">
+                <h3 class="text-2xl font-bold mb-2">Elite Champ</h3>
+                <div class="text-4xl font-black mb-8 text-blue-400">MUR 9,800</div>
+                <ul class="space-y-4 mb-10 flex-1 text-slate-400">
+                    <li class="flex gap-3"><i data-lucide="check" class="text-blue-500 w-5 h-5"></i> Competition Rod</li>
+                    <li class="flex gap-3"><i data-lucide="check" class="text-blue-500 w-5 h-5"></i> Tournament Grade Reel</li>
+                    <li class="flex gap-3"><i data-lucide="check" class="text-blue-500 w-5 h-5"></i> Priority Warranty</li>
+                </ul>
+                <button class="w-full py-4 rounded-xl border border-blue-500/30 text-blue-400 font-bold hover:bg-blue-500/10 transition-all">Order Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-32 bg-slate-950 px-6">
+        <div class="max-w-4xl mx-auto bg-slate-900 rounded-[2rem] p-8 md:p-16 border border-slate-800 initial-hide">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-black mb-4">GET IN <span class="text-blue-500">TOUCH</span></h2>
+                <p class="text-slate-400">Questions about our gear? Drop us a message.</p>
+            </div>
+            <form class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <input type="text" placeholder="Your Name" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-6 py-4 focus:border-blue-500 outline-none transition-all">
+                    <input type="email" placeholder="Email Address" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-6 py-4 focus:border-blue-500 outline-none transition-all">
+                </div>
+                <textarea placeholder="Your Message" rows="5" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-6 py-4 focus:border-blue-500 outline-none transition-all"></textarea>
+                <button class="w-full py-5 bg-blue-600 hover:bg-blue-500 rounded-xl font-black text-lg transition-all shadow-xl shadow-blue-600/20">
+                    Send Message
+                </button>
+            </form>
+            <div class="mt-12 flex flex-col md:flex-row justify-between gap-8 border-t border-slate-800 pt-12 text-slate-400">
+                <a href="https://www.google.com/search?q=blue+bay&sca_esv=0d82fdce82ae5c26&sxsrf=ANbL-n4Bq_aaDwO8tGIMJqDviR25cDDOsQ%3A1778872496025&source=hp&ei=r3AHaqrnO_DJhbIP2s_H4A4&iflsig=AFdpzrgAAAAAagd-wPiOxgdC8AJzQI1kJpM6_4CJyndb&ved=0ahUKEwjq-uS5gLyUAxXwZEEAHdrnEewQ4dUDCCU&uact=5&oq=blue+bay&gs_lp=Egdnd3Mtd2l6IghibHVlIGJheTIREC4YrwEYxwEYkQIYgAQYigUyCxAAGIAEGIoFGJECMgsQLhiRAhiABBiKBTIFEC4YgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyCxAuGIAEGMcBGK8BMgsQLhiABBjHARivATIFEAAYgARI-R1QqgRYqRNwAXgAkAEBmAGlBKABsxWqAQkyLTIuNS4wLjG4AQPIAQD4AQGYAgigAv0RqAIKwgINECMY8AUYyQIY6gIYJ8ICBxAjGOoCGCfCAg0QIxjJAhjwBRjqAhgnwgIKECMYgAQYigUYJ8ICChAjGMkCGPAFGCfCAhEQLhiABBiKBRiRAhjHARivAcICCxAuGIAEGIoFGJECwgIREC4YgwEYxwEYsQMY0QMYgATCAggQABiABBixA8ICERAuGIAEGLEDGIMBGMcBGNEDwgIKECMY8AUYyQIYJ8ICCBAuGIAEGLEDwgINEAAYgAQYigUYsQMYCsICCxAuGIAEGMcBGNEDwgILEC4YgAQYsQMYgwHCAggQLhixAxiABMICCxAuGK8BGMcBGIAEwgIOEC4YgAQYxwEYrwEYmAWYAxTxBT8asm6pEde7kgcFMS4zLTegB6yoAbIHAzMtN7gH6RHCBwUyLTQuNMgHSoAIAQ&sclient=gws-wiz&zx=1778874214747" class="flex items-center gap-3" aria-label="Location"><i data-lucide="map-pin" class="text-blue-500"></i>Blue Bay Mauritius</a>
+                <a href="#" class="flex items-center gap-3" aria-label="Phone"><i data-lucide="phone" class="text-blue-500"></i> +230 57880180</a>
+                <a href="#" class="flex items-center gap-3" aria-label="Email"><i data-lucide="mail" class="text-blue-500"></i> hello@fishflex.mu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-12 border-t border-slate-900 text-center text-slate-500 text-sm">
+        <div class="flex justify-center gap-6 mb-6">
+            <i data-lucide="facebook" class="hover:text-blue-500 cursor-pointer transition-colors"></i>
+            <i data-lucide="instagram" class="hover:text-blue-500 cursor-pointer transition-colors"></i>
+            <i data-lucide="twitter" class="hover:text-blue-500 cursor-pointer transition-colors"></i>
+        </div>
+        <p>&copy; 2026 Fish Flex MU. All rights reserved.</p>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script>
+        lucide.createIcons();
+
+        // Mouse Background Gradient
+        const hero = document.querySelector('#home');
+        const grad = document.querySelector('#mouse-gradient');
+        hero.addEventListener('mousemove', (e) => {
+            const x = (e.clientX / window.innerWidth) * 100;
+            const y = (e.clientY / window.innerHeight) * 100;
+            grad.style.background = `radial-gradient(circle at ${x}% ${y}%, rgba(37,99,235,0.25) 0%, transparent 60%)`;
+        });
+
+        // Scroll Reveal
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('reveal');
+            });
+        }, { threshold: 0.15 });
+        document.querySelectorAll('.initial-hide').forEach(el => observer.observe(el));
+
+        // 3D Card Tilt
+        document.querySelectorAll('.pricing-card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = (e.clientX - rect.left) / rect.width - 0.5;
+                const y = (e.clientY - rect.top) / rect.height - 0.5;
+                card.style.transform = `perspective(1000px) rotateY(${x * 15}deg) rotateX(${y * -15}deg) scale3d(1.02, 1.02, 1.02)`;
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = `perspective(1000px) rotateY(0deg) rotateX(0deg) scale3d(1, 1, 1)`;
+            });
+        });
+    </script>
+</body>
+</html>

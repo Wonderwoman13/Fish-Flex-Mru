@@ -1,0 +1,33 @@
+/* Entry Animations */
+.initial-hide {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+.reveal {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* 3D Card Physics */
+.pricing-card {
+    transition: transform 0.15s ease-out, box-shadow 0.3s ease;
+    transform-style: preserve-3d;
+    cursor: pointer;
+}
+
+#mouse-gradient {
+    background: radial-gradient(circle at center, rgba(37,99,235,0.15) 0%, transparent 70%);
+}
+
+/* Float animation for the hero card */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+#hero-card {
+    animation: float 5s ease-in-out infinite;
+}
